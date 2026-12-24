@@ -1,0 +1,214 @@
+# Dory 2.0 4B bf16 -> IQ4R-L: the shared block (sublayers 14-37, run once a loop) is a computed 4-bit
+# trellis fitted by GPTQ against Hessians recorded from the bf16 container at 4 loops ($CALIB); the
+# input and output blocks, the GDP/attention output projections and the head are int8.
+blk.0.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.0.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.0.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.0.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.1.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.1.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.1.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.1.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.2.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.2.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.2.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.2.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.3.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.3.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.3.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.3.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.4.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.4.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.4.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.4.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.5.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.5.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.5.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.5.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.6.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.6.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.6.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.6.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.7.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.7.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.7.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.7.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.8.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.8.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.8.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.8.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.9.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.9.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.9.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.9.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.10.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.10.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.10.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.10.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.11.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.11.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.11.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.11.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.12.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.12.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.12.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.12.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.13.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.13.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.13.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.13.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.14.gdp_in.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.14.attn_qkv.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.14.ffn_up.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.14.ffn_down.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.15.gdp_in.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.15.attn_qkv.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.15.ffn_up.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.15.ffn_down.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.16.gdp_in.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.16.attn_qkv.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.16.ffn_up.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.16.ffn_down.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.17.gdp_in.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.17.attn_qkv.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.17.ffn_up.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.17.ffn_down.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.18.gdp_in.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.18.attn_qkv.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.18.ffn_up.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.18.ffn_down.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.19.gdp_in.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.19.attn_qkv.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.19.ffn_up.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.19.ffn_down.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.20.gdp_in.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.20.attn_qkv.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.20.ffn_up.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.20.ffn_down.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.21.gdp_in.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.21.attn_qkv.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.21.ffn_up.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.21.ffn_down.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.22.gdp_in.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.22.attn_qkv.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.22.ffn_up.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.22.ffn_down.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.23.gdp_in.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.23.attn_qkv.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.23.ffn_up.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.23.ffn_down.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.24.gdp_in.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.24.attn_qkv.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.24.ffn_up.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.24.ffn_down.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.25.gdp_in.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.25.attn_qkv.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.25.ffn_up.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.25.ffn_down.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.26.gdp_in.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.26.attn_qkv.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.26.ffn_up.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.26.ffn_down.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.27.gdp_in.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.27.attn_qkv.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.27.ffn_up.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.27.ffn_down.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.28.gdp_in.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.28.attn_qkv.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.28.ffn_up.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.28.ffn_down.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.29.gdp_in.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.29.attn_qkv.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.29.ffn_up.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.29.ffn_down.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.30.gdp_in.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.30.attn_qkv.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.30.ffn_up.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.30.ffn_down.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.31.gdp_in.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.31.attn_qkv.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.31.ffn_up.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.31.ffn_down.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.32.gdp_in.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.32.attn_qkv.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.32.ffn_up.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.32.ffn_down.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.33.gdp_in.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.33.attn_qkv.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.33.ffn_up.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.33.ffn_down.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.34.gdp_in.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.34.attn_qkv.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.34.ffn_up.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.34.ffn_down.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.35.gdp_in.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.35.attn_qkv.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.35.ffn_up.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.35.ffn_down.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.36.gdp_in.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.36.attn_qkv.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.36.ffn_up.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.36.ffn_down.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.37.gdp_in.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.37.attn_qkv.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.37.ffn_up.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.37.ffn_down.weight  gptq codes=u4 tcq=16 tcq_code=mad tcq_rows=1024 block=1x* scale=f32 transform=fwht128 tcq_gain=1.12 damp=0.01 calib=$CALIB tcq_order=1
+blk.38.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.38.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.38.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.38.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.39.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.39.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.39.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.39.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.40.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.40.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.40.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.40.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.41.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.41.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.41.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.41.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.42.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.42.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.42.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.42.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.43.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.43.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.43.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.43.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.44.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.44.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.44.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.44.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.45.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.45.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.45.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.45.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.46.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.46.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.46.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.46.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.47.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.47.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.47.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.47.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.48.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.48.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.48.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.48.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.49.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.49.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.49.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.49.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.50.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.50.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.50.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.50.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.51.gdp_in.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.51.attn_qkv.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.51.ffn_up.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.51.ffn_down.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.*.gdp_out.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+blk.*.attn_output.weight  rtn codes=i8 group=128 scale=bf16 transform=fwht128 clamp=sym rule=search
+output.weight  rtn codes=i8 group=128 scale=bf16 clamp=sym rule=search
